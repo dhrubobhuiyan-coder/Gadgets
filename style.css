@@ -1,0 +1,18 @@
+
+.container{
+    margin-bottom: 100px;
+}
+.carousel-item{
+    padding: 20px 40px;
+}
+.touch{
+    background-color: black;
+    color: aqua;
+}
+.card{
+    border: none;
+    box-shadow: 5px 5px 5px 5px lightgray;
+}
+.chobi{
+    border: gray;
+}
